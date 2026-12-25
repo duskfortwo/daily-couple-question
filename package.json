@@ -1,0 +1,59 @@
+{
+  "name": "daily-couple-question",
+  "version": "0.1.0",
+  "description": "One reflective open question per calendar day for couples, the same for both partners, plus a days-together counter. Library and MCP server.",
+  "keywords": [
+    "couples",
+    "relationship",
+    "conversation-starters",
+    "daily-question",
+    "questions",
+    "mcp",
+    "mcp-server"
+  ],
+  "homepage": "https://duskfortwo.com/",
+  "bugs": {
+    "url": "https://github.com/duskfortwo/daily-couple-question/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/duskfortwo/daily-couple-question.git"
+  },
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "daily-couple-question": "dist/mcp.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.12.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
