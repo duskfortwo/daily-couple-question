@@ -75,6 +75,17 @@ Days together: 1045
 
 The same values are returned as structured content: `date`, `id`, `theme`, `question` and `daysTogether`.
 
+## Use with pi
+
+If you work in the [pi](https://pi.dev) agent, add the package there:
+
+```sh
+pi install npm:daily-couple-question
+```
+
+This registers `todays_question` inside pi. Ask for tonight's question, and mention the day you got together if you want
+the count as well. The day comes from the clock of the machine pi runs on, unless you name a date.
+
 ## License
 
 MIT

@@ -1,7 +1,7 @@
 {
   "name": "daily-couple-question",
   "mcpName": "com.duskfortwo/daily-couple-question",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "One reflective open question per calendar day for couples, the same for both partners, plus a days-together counter. Library and MCP server.",
   "keywords": [
     "couples",
@@ -10,7 +10,8 @@
     "daily-question",
     "questions",
     "mcp",
-    "mcp-server"
+    "mcp-server",
+    "pi-package"
   ],
   "homepage": "https://duskfortwo.com/",
   "bugs": {
@@ -31,6 +32,11 @@
   "types": "./dist/index.d.ts",
   "bin": {
     "daily-couple-question": "dist/mcp.js"
+  },
+  "pi": {
+    "extensions": [
+      "./dist/pi.js"
+    ]
   },
   "files": [
     "dist",
