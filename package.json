@@ -1,5 +1,6 @@
 {
   "name": "daily-couple-question",
+  "mcpName": "com.duskfortwo/daily-couple-question",
   "version": "0.1.0",
   "description": "One reflective open question per calendar day for couples, the same for both partners, plus a days-together counter. Library and MCP server.",
   "keywords": [
