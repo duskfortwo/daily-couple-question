@@ -1,0 +1,16 @@
+[package]
+name = "daily-couple-question"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.70"
+description = "A reflective question for couples chosen from the calendar date, so both partners get the same one, plus a days-together counter."
+license = "MIT"
+homepage = "https://duskfortwo.com/"
+repository = "https://github.com/duskfortwo/daily-couple-question"
+documentation = "https://docs.rs/daily-couple-question"
+readme = "README.md"
+keywords = ["couples", "relationship", "daily-question", "conversation", "questions"]
+categories = ["date-and-time"]
+include = ["/src", "/README.md", "/LICENSE"]
+
+[dependencies]
