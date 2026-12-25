@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.duskfortwo/daily-couple-question",
+  "title": "Daily Couple Question",
+  "description": "One open question per calendar day, the same for both partners, plus a days-together count.",
+  "websiteUrl": "https://duskfortwo.com/",
+  "repository": {
+    "url": "https://github.com/duskfortwo/daily-couple-question",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "daily-couple-question",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
